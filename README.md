@@ -31,6 +31,6 @@ Same template as the [Qwen guide](https://lovespark.love/qwen-guide/): flat pape
 
 ## License
 
-MIT. The papers belong to their authors; this archive only links to them.
+MITNC-1.0. The papers belong to their authors; this archive only links to them.
 
 100% local · no tracking · made for neurodivergent learners 🐺
